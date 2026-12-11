@@ -1,3 +1,8 @@
+#
+# Copyright (C) 2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
 # From the stock OS3.0.5.0.WBVINXM system_ext policy.
 # Unisoc/Xiaomi system_ext public types referenced by the prebuilt API-33 vendor policy.
 

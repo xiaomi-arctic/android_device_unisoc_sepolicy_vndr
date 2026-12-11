@@ -1,3 +1,8 @@
+;;
+;; Copyright (C) 2026 The LineageOS Project
+;; SPDX-License-Identifier: Apache-2.0
+;;
+
 ;; new_objects: system_ext public types with no analogue in API 31.0
 ;; (the stock vendor is API 33; only 33.0 has a frozen copy).
 (type new_objects)

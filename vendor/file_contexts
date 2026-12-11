@@ -1,3 +1,8 @@
+#
+# Copyright (C) 2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
 /(vendor|sustem/vendor)/bin/hw/android\.hardware\.confirmationui@1\.0-service u:object_r:hal_confirmationui_default_exec:s0
 /(vendor|system/vendor)/bin/charged u:object_r:charged_exec:s0
 /(vendor|system/vendor)/bin/connmgr u:object_r:wcnd_exec:s0

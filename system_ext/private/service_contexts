@@ -1,3 +1,8 @@
+#
+# Copyright (C) 2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
 # From the stock system_ext_service_contexts
 security          u:object_r:security_service:s0
 vendor.unisoc.frameworks.srmi.ISrmiManager/default      u:object_r:fwk_srmi_service:s0

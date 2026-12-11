@@ -1,3 +1,8 @@
+#
+# Copyright (C) 2026 The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
 # From the stock system_ext_property_contexts
 persist.unipnp.      u:object_r:unipnp_prop:s0
 vendor.unipnp.      u:object_r:unipnp_prop:s0
