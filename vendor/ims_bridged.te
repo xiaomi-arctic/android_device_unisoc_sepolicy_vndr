@@ -4,7 +4,8 @@
 #
 
 allowxperm ims_bridged self:udp_socket ioctl { 0x8933 0x8946 };
-allow ims_bridged fs_bpf:dir search;
+# Android 17 neverallow: only bpfdomain may search /sys/fs/bpf.
+dontaudit ims_bridged fs_bpf:dir search;
 allow ims_bridged ims_bridged:capability { net_admin net_raw sys_module };
 allow ims_bridged ims_bridged:netlink_generic_socket { bind create getattr read setattr setopt write };
 allow ims_bridged ims_bridged:netlink_route_socket { bind create getattr nlmsg_read nlmsg_write read setattr setopt write };
