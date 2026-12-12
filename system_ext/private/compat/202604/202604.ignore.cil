@@ -3,7 +3,7 @@
 ;; SPDX-License-Identifier: Apache-2.0
 ;;
 
-;; new_objects: system_ext public types with no analogue in API 30.0
+;; new_objects: system_ext public types with no analogue in API 202604
 ;; (the stock vendor is API 33; only 33.0 has a frozen copy).
 (type new_objects)
 (typeattribute new_objects)
@@ -100,6 +100,5 @@
     iso9660
     udf
     usb_uvc_config_prop
-    vendor_persist_camera_prop
     vendor_persist_nfc_prop
     xtra_control_prop))

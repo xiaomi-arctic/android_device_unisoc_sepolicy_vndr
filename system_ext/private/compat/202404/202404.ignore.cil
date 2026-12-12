@@ -97,4 +97,8 @@
     ylog_exec
     ylog_file
     ylog_prop
-    vendor_persist_camera_prop))
+    iso9660
+    udf
+    usb_uvc_config_prop
+    vendor_persist_nfc_prop
+    xtra_control_prop))
