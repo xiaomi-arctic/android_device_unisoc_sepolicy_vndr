@@ -317,7 +317,6 @@
 /sys/kernel/debug/pvr/driver_stats u:object_r:debugfs_pvr:s0
 /sys/kernel/debug/pvr/memtrack_stats u:object_r:debugfs_pvr:s0
 /sys/kernel/debug/sipc(/.*)? u:object_r:debugfs_sipc:s0
-/system/bin/fsck.exfat u:object_r:fsck_exec:s0
 /systeminfo(/.*)? u:object_r:prod_file:s0
 /vendor/bin/create_splloader_dual_slot_byname_path\.sh u:object_r:create_spl_link_exec:s0
 /vendor/bin/gpsd u:object_r:gpsd_exec:s0
