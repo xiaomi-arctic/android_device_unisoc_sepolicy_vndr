@@ -98,7 +98,6 @@ type sysfs_jit_can_reclaim, fs_type, sysfs_type;
 type proc_cmd_history, fs_type, proc_type;
 type proc_uic_ec, fs_type, proc_type;
 type sysfs_bootinfo, fs_type, sysfs_type;
-type sysfs_block, fs_type, sysfs_type;
 type virtual_proximity_file, fs_type, proc_type, sysfs_type;
 type minidump_data_file, data_file_type, file_type;
 type sysfs_simtray_status, fs_type, sysfs_type;
