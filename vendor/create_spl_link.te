@@ -23,6 +23,9 @@ allow create_spl_link vendor_toolbox_exec:file execute_no_trans;
 allow create_spl_link sysfs_devices_block:dir r_dir_perms;
 allow create_spl_link sysfs_devices_block:file getattr;
 allow create_spl_link { sysfs_memory sysfs_dpu sysfs_block }:file getattr;
+# Android 17 labels /sys/class/block (and its sdX links) sysfs_block: without this the script's
+# [ -e /sys/class/block/sda ] fails and spl_a/spl_b point at nonexistent eMMC boot partitions.
+r_dir_file(create_spl_link, sysfs_block)
 # The PMIC LED and extcon dirs are sysfs_leds / sysfs_extcon (genfs_contexts); the find walk lists them.
 allow create_spl_link sysfs_leds:dir r_dir_perms;
 allow create_spl_link sysfs_leds:file getattr;
